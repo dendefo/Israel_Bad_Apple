@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Israel_Bad_Apple": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
